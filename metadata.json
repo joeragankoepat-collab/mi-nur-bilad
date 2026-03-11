@@ -1,0 +1,8 @@
+{
+  "name": "Remix: Absensi Guru FIX",
+  "description": "Aplikasi Absensi Guru berbasis Web (PWA) dengan Google Spreadsheet",
+  "requestFramePermissions": [
+    "camera",
+    "geolocation"
+  ]
+}
